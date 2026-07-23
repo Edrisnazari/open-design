@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "clone-audit-mrwv6gvi",
+  "title": "Clone Audit",
+  "version": "0.1.0",
+  "description": "- Project: /Users/edris/Library/Application Support/Open Design/namespaces/release-stable/data/projects/fbb79379-46e3-4ab3-87a8-96c54b3b4ebb - Scanned files: 46 - Findings: 2835",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

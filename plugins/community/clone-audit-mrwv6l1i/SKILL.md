@@ -1,0 +1,577 @@
+# Clone Audit
+
+- Project: /Users/edris/Library/Application Support/Open Design/namespaces/release-stable/data/projects/fbb79379-46e3-4ab3-87a8-96c54b3b4ebb
+- Scanned files: 46
+- Findings: 2835
+
+## 保真度硬伤（字体 / 图片 / 颜色）
+- 未发现
+
+## 追踪脚本 / 统计像素
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:155 · Google Tag Manager · `googletagmanager`
+- source_html/about.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/about.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/about.html:371 · Google Tag Manager · `googletagmanager`
+- source_html/about.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/about.html:377 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/blogs.html:66 · Google Tag Manager · `googletagmanager`
+- source_html/blogs.html:366 · Google Tag Manager · `googletagmanager`
+- source_html/blogs.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:69 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:70 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:369 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:370 · Google Analytics / gtag · `gtag(`
+- source_html/blogs.html:372 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/car-repair-geelong-west.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/car-repair-geelong-west.html:368 · Google Tag Manager · `googletagmanager`
+- source_html/car-repair-geelong-west.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:371 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:372 · Google Analytics / gtag · `gtag(`
+- source_html/car-repair-geelong-west.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:15 · Google Tag Manager · `googletagmanager`
+- source_html/contact.html:91 · Google Tag Manager · `googletagmanager`
+- source_html/contact.html:394 · Google Tag Manager · `googletagmanager`
+- source_html/contact.html:18 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:19 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:21 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:94 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:95 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:97 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:397 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:398 · Google Analytics / gtag · `gtag(`
+- source_html/contact.html:400 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/dyno-tuning.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/dyno-tuning.html:371 · Google Tag Manager · `googletagmanager`
+- source_html/dyno-tuning.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/dyno-tuning.html:377 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/dyno.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/dyno.html:371 · Google Tag Manager · `googletagmanager`
+- source_html/dyno.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/dyno.html:377 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/gallery.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/gallery.html:371 · Google Tag Manager · `googletagmanager`
+- source_html/gallery.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/gallery.html:377 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/index.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/index.html:369 · Google Tag Manager · `googletagmanager`
+- source_html/index.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:372 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:373 · Google Analytics / gtag · `gtag(`
+- source_html/index.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/mechanics-geelong-west-vic.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/mechanics-geelong-west-vic.html:368 · Google Tag Manager · `googletagmanager`
+- source_html/mechanics-geelong-west-vic.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:371 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:372 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-geelong-west-vic.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/mechanics-torquay-vic.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/mechanics-torquay-vic.html:371 · Google Tag Manager · `googletagmanager`
+- source_html/mechanics-torquay-vic.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/mechanics-torquay-vic.html:377 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/services.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/services.html:371 · Google Tag Manager · `googletagmanager`
+- source_html/services.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:374 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:375 · Google Analytics / gtag · `gtag(`
+- source_html/services.html:377 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:9 · Google Tag Manager · `googletagmanager`
+- source_html/vehicle-inspections-geelong-vic.html:68 · Google Tag Manager · `googletagmanager`
+- source_html/vehicle-inspections-geelong-vic.html:368 · Google Tag Manager · `googletagmanager`
+- source_html/vehicle-inspections-geelong-vic.html:12 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:13 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:15 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:71 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:72 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:74 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:371 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:372 · Google Analytics / gtag · `gtag(`
+- source_html/vehicle-inspections-geelong-vic.html:374 · Google Analytics / gtag · `gtag(`
+
+## 原站品牌残留
+- about.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:80 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:86 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:90 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:91 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:504 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:557 · brand residue: Balyang Motors · `Balyang motors`
+- about.html:636 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:651 · brand residue: Balyang Motors · `Balyang Motors`
+- about.html:954 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:81 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:81 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:84 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:88 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:348 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:348 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:576 · brand residue: Balyang Motors · `Balyang Motors`
+- blogs.html:883 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:80 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:86 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:348 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:348 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:452 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:455 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:476 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:526 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:527 · brand residue: Balyang Motors · `Balyang Motors`
+- car-repair-geelong-west.html:755 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:13 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:105 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:105 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:108 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:113 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:374 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:374 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:375 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:375 · brand residue: Balyang Motors · `Balyang Motors`
+- contact.html:862 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:90 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno-tuning.html:802 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:80 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:86 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:91 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:460 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:461 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:782 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:837 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:837 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:892 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:892 · brand residue: Balyang Motors · `Balyang Motors`
+- dyno.html:1139 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:90 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- gallery.html:1111 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:88 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:350 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:350 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:619 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:785 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:788 · brand residue: Balyang Motors · `Balyang Motors`
+- index.html:1372 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:80 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:86 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:348 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:348 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:349 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:451 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:468 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:481 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-geelong-west-vic.html:709 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:80 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:86 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:90 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:91 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:456 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:457 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:470 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:492 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:494 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:512 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:514 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:514 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:527 · brand residue: Balyang Motors · `Balyang Motors`
+- mechanics-torquay-vic.html:755 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:7 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:80 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:82 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:85 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:86 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:90 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:91 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:351 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:352 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:582 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:1116 · brand residue: Balyang Motors · `Balyang Motors`
+- services.html:1382 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:17 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:25 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:26 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:113 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:115 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:115 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:118 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:119 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:123 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:124 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:395 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:395 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:396 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:396 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:548 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:601 · brand residue: Balyang Motors · `Balyang motors`
+- source_html/about.html:680 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:695 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/about.html:998 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:17 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:25 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:26 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:112 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:112 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:115 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:119 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:390 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:390 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:391 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:391 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:618 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/blogs.html:925 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:25 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:26 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:113 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:115 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:115 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:119 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:392 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:392 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:393 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:393 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:496 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:499 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:520 · brand residue: Balyang Motors · `Balyang Motors`
+- source_html/car-repair-geelong-west.html:570 · brand residue: Balyang Motors · `Balyang Motors`
+- 还有 176 条未展开
+
+## 日文残留
+- 未发现
+
+## TODO / 占位内容
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:265 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:280 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/references/deliverables.md:137 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/references/design-dna.md:41 · TODO / placeholder content · `TODO`
+
+## 外部依赖 / 外链风险
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:64 · external URL · `https://raw.githubusercontent.com/`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:171 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:176 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:183 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/references/design-dna.md:7 · external URL · `https://github.com/zanwei/design-dna`
+- .od-skills/web-clone-a5a9cd5828/references/effect-extraction.md:6 · external URL · `https://github.com/lixiaolin94/skills`
+- .od-skills/web-clone-a5a9cd5828/references/marbles-case.md:3 · external URL · `https://chiuhans111.github.io/marbles/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:38 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:49 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:51 · external URL · `https://use\.typekit\.net/`
+- about.html:6 · external URL · `https://gmpg.org/xfn/11`
+- about.html:78 · external URL · `https://wpmudev.com/project/smartcrawl-wordpress-seo/`
+- about.html:84 · external URL · `https://www.balyangmotors.com.au/about/`
+- about.html:372 · external URL · `https://www.facebook.com/profile.php?id=61572772528496`
+- about.html:376 · external URL · `https://maps.google.com/?q=15`
+- about.html:710 · external URL · `https://cdn.trustindex.io/loader.js?331b82826613433d0996f08ac1f`
+- about.html:761 · external URL · `https://www.facebook.com/profile.php?id=61572772528496`
+- about.html:774 · external URL · `https://www.afterpay.com/en-AU/stores/182991/locations`
+- about.html:948 · external URL · `https://www.ourauto.com.au/`
+- about.html:990 · external URL · `https://www.facebook.com/profile.php?id=61572772528496`
+- about.html:1010 · external URL · `https://www.balyangmotors.com.au/wp-admin/admin-ajax.php`
+- about.html:1010 · external URL · `https://www.balyangmotors.com.au/wp-content/themes/flatsome/assets/`
+- assets/fonts/fonts.css:1 · external URL · `https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=en`
+- assets/fonts/fonts.css:6 · external URL · `https://fonts.gstatic.com/l/font?kit=5aUu9-KzpRiLCAt4Unrc-xIKmCU5mEh8jGdDgR9YgwwfxvM5NmKBR3I&skey=b20c8ebc9802c116&v=v25`
+- assets/fonts/fonts.css:11 · external URL · `https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&text=%EE%97%8B%EE%97%8C&lang=en`
+- assets/fonts/fonts.css:16 · external URL · `https://fonts.gstatic.com/l/font?kit=kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDCvHOejbd5zrDAt69P`
+- assets/fonts/fonts.css:37 · external URL · `https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en`
+- assets/fonts/fonts.css:43 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiIUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:51 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiAUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:59 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPh0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:67 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj8UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:75 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjYUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:83 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjMUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:91 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiMUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:99 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:107 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj4UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:115 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjEUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:123 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPikUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:131 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPhEUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:139 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjAUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:147 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjkUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:155 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjsUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:163 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPioUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:171 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPisUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:179 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi8UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:187 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPlwUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:195 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiQUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:203 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi4UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:211 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiYUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:219 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:227 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjwUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:235 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvbQoi-E.woff2`
+- assets/fonts/fonts.css:243 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiIUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:251 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiAUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:259 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPh0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:267 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj8UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:275 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjYUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:283 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjMUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:291 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiMUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:299 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:307 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj4UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:315 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjEUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:323 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPikUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:331 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPhEUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:339 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjAUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:347 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjkUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:355 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjsUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:363 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPioUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:371 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPisUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:379 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi8UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:387 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPlwUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:395 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiQUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:403 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi4UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:411 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiYUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:419 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:427 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjwUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:435 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvbQoi-E.woff2`
+- assets/fonts/fonts.css:443 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiIUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:451 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiAUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:459 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPh0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:467 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj8UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:475 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjYUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:483 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjMUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:491 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiMUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:499 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:507 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj4UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:515 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjEUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:523 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPikUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:531 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPhEUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:539 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjAUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:547 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjkUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:555 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjsUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:563 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPioUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:571 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPisUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:579 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi8UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:587 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPlwUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:595 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiQUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:603 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi4UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:611 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiYUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:619 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj0UvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:627 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjwUvbQoi-Entw.woff2`
+- assets/fonts/fonts.css:635 · external URL · `https://fonts.gstatic.com/s/googlesans/v70/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvbQoi-E.woff2`
+- assets/fonts/fonts.css:643 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFp2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:651 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFh2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:659 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qGV2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:667 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEd2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:675 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qE52i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:683 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEt2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:691 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFt2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:699 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFV2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:707 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEZ2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:715 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEl2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:723 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFF2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:731 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qGl2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:739 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEh2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:747 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFB2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:755 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEF2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:763 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEN2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:771 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFJ2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:779 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFN2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:787 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFd2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:795 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qCR2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:803 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFx2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:811 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFZ2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:819 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qF52i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:827 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEV2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:835 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qER2i0VBuxOCBA.woff2`
+- assets/fonts/fonts.css:851 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnhjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:859 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnpjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:867 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnkdjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:875 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmVjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:883 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmxjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:891 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmljtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:899 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnljtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:907 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnndjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:915 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmRjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:923 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmtjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:931 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnNjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:939 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnktjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:947 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmpjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:955 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnJjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:963 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmNjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:971 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmFjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:979 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnBjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:987 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnFjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:995 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnVjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1003 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVngZjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1011 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnn5jtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1019 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnRjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1027 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnxjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1035 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmdjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1043 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmZjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1059 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnhjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1067 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnpjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1075 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnkdjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1083 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmVjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1091 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmxjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1099 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmljtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1107 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnljtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1115 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnndjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1123 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmRjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1131 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmtjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1139 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnNjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1147 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnktjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1155 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmpjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1163 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnJjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1171 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmNjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1179 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmFjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1187 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnBjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1195 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnFjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1203 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnVjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1211 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTngZjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1219 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnn5jtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1227 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnRjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1235 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnxjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1243 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmdjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1251 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmZjtjm4DZzFQQ.woff2`
+- assets/fonts/fonts.css:1259 · external URL · `https://fonts.gstatic.com/s/googlesanstext/v25/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmhjtjm4DZw.woff2`
+- assets/fonts/fonts.css:1268 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1277 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1286 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1295 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1304 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1313 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1322 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1331 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1349 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1358 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1367 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1376 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1385 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1394 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1403 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1412 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1430 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1439 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1448 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1457 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1466 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBHMdazTgWw.woff2`
+- assets/fonts/fonts.css:1475 · external URL · `https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBHMdazTgWw.woff2`
+- 还有 2110 条未展开
+
+## 结论
+- 需要处理上面的残留项后再声明可部署。
+
+## Provenance
+
+Formalized by Open Design from candidate 64ecfe70-877c-4236-be93-9d8036d0170a.
